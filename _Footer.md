@@ -1,3 +1,5 @@
-#Bucks New
-##Boncica Marius Daniel
-##www.unicoais.com
+#Welcome to the BUCKS-NEW-C0452 wiki!
+##Bucks New
+## COURSE WORK 1CO452
+## Marius Daniel Boncica
+## ID: 22045429@bucks.ac.uk
