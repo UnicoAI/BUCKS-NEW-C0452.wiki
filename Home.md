@@ -42,4 +42,6 @@ Create a Gui interface -Create method to upload mp3 files -Asociate songs in Alb
 <img width="485" alt="UPLOAD NEW SONG" src="https://user-images.githubusercontent.com/102974083/201198187-6a64387f-24fc-4388-8e77-936d8ab4286d.png">
 <img width="586" alt="add new song" src="https://user-images.githubusercontent.com/102974083/201198189-948d8be2-4855-43ec-b2ab-908e207e6aa0.png">
 <img width="461" alt="delete by list number" src="https://user-images.githubusercontent.com/102974083/201198191-5bd53f72-9088-4c36-becd-69e71211e071.png">
+<img width="737" alt="Diagram Drawing2" src="https://user-images.githubusercontent.com/102974083/201319078-a2083fef-b080-45a9-8dc3-658dbdd830cb.png">
+<img width="756" alt="Design Application Drawing" src="https://user-images.githubusercontent.com/102974083/201319082-61b7e960-a966-4eaa-95c6-cedf275553ff.png">
 
