@@ -40,6 +40,9 @@ Create a Gui interface -Create method to upload mp3 files -Asociate songs in Alb
 <img width="480" alt="EXIT PROGRAM" src="https://user-images.githubusercontent.com/102974083/201199894-e60f6622-51b0-4056-9367-10a5bde341ec.png">
 <img width="485" alt="find by name plud delete" src="https://user-images.githubusercontent.com/102974083/201199897-a0752152-4201-4180-9af3-cd25693a5cb6.png">
 <img width="497" alt="findplaycount and playnext" src="https://user-images.githubusercontent.com/102974083/201199899-6b0b3ba7-e406-4326-a33c-f1099a51aa66.png">
-<img width="464" alt="menu" src="https://user-images.githubusercontent.com/102974083/201199900-dfdd9283-156a-4fca-8951-886ffdf287a7.png">
+<img width="464" alt="me
+<img width="737" alt="Diagram Drawing2" src="https://user-images.githubusercontent.com/102974083/201319354-f23ea396-bfbf-4411-ba81-50f7dff7ac65.png">
+<img width="756" alt="Design Application Drawing" src="https://user-images.githubusercontent.com/102974083/201319361-588ad50f-697d-4289-ad8a-e7ee4285de32.png">
+nu" src="https://user-images.githubusercontent.com/102974083/201199900-dfdd9283-156a-4fca-8951-886ffdf287a7.png">
 <img width="608" alt="playcount find and play - Copy" src="https://user-images.githubusercontent.com/102974083/201199902-33377614-3963-43a1-891a-d63e3011ca05.png">
 <img width="608" alt="playcount find and play" src="https://user-images.githubusercontent.com/102974083/201199903-8be53d06-e087-4d9d-ab7c-d328a04d7953.png">
