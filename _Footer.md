@@ -17,19 +17,33 @@ ID: [22045429@bucks.ac.uk](mailto:22045429@bucks.ac.uk)
        https://github.com/UnicoAI/CW1_Marius_Boncica.git
 Week 1 to Week 5 Exercises CW1 DUE 11 November 2022
 
-CW1 Assessment Brief Your task is to develop a basic console application that will emulate the main features of a music streaming service such as Spotify or Apple Music. You should code a basic application that is able to store a list of song objects. Each song object should be able to store the artist’s name, the song title and the current number of times the song has been played.
-
-Your application should have the following features:
-
-Add a new song to the list of songs Remove a new song from the list of songs Print a list of all the songs stored Print a list of songs over a given number of plays
-
+CW1 Assessment Brief 
+Task is to develop a basic console application that will emulate the main features of a music streaming service such as Spotify or Apple Music.
+Code a basic application that can store a list of song objects.
+ Each song object should be able to store the artist’s name, the song title, and the current number of times the song has been played.
+Application should have the following features:
+Add a new song to the list of songs
+ Remove a new song from the list of songs 
+Print a list of all the songs stored 
+Print a list of songs over a given number of plays
 CW1 Application Description
 
-I created 2 classes: Class Song containing constructors for song Class Album (to create an Array List and LinkedList to enable player songs to be arranged in a list and being played) Main class for running/testing app with basic console menu Application has a collection of 12 songs and a playlist of 10 songs already created User can create his own playlist using the songs stored in the app by using only title of song or by adding new songs User can play the songs and navigate through playlist using next or previous functions User cand delete songs / print list of songs / find songs by the number of play counts.
-
+Application contains: 
+1-Class Song containing constructors for song called Song.java
+2-Class Album (to create an Array List and LinkedList to enable player songs to be arranged in a list and being played) called Album.java
+3-Main class called Main.java for running/testing app with basic console menu.
+User Experience:
+ Application has a collection of 12 songs and a playlist of 10 songs is already created.
+ User can create his own playlist using the songs stored in the app by using only title of song or by adding new songs.
+ User can play the songs and navigate through playlist using next or previous functions.
+User cand delete songs / print list of songs / find songs by the number of play counts.
+Futures:
 Futures that can be added to the application:
+•	Create a Gui interface 
+•	Create method to upload mp3 files 
+•	Associate songs in Albums 
+•	Create User Account Interface
 
-Create a Gui interface -Create method to upload mp3 files -Asociate songs in Albums -Create User Account Interface
 
 <img width="605" alt="playlist" src="https://user-images.githubusercontent.com/102974083/201199880-9b9d98af-4885-458b-893d-81d9dc6c7b39.png">
 <img width="490" alt="printlist next previous" src="https://user-images.githubusercontent.com/102974083/201199882-0eaeeb22-8cc4-4017-8280-0e7c3fdec1a4.png">
